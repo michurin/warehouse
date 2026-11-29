@@ -9,11 +9,11 @@ function M.act()
     return
   end
 
-  vim.ui.select(suggestions, {
-    prompt = 'Spell suggest' .. word,
+  vim.ui.select(vim.tbl_map(function(w) return " " .. w end, suggestions), {
+    prompt = word,
   }, function(choice)
     if choice then
-      vim.cmd('normal! ciw' .. choice)
+      vim.cmd('normal! ciw' .. choice:sub(2))
     end
   end)
 end
