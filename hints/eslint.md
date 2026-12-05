@@ -31,3 +31,10 @@ eslint --no-config-lookup static/script.js
 /*eslint prefer-arrow-callback: "error"*/
 /*eslint arrow-body-style: "error"*/
 ```
+
+## appendix: stylelint
+
+```
+npm i --prefix=$HOME/.local stylelint
+ln -s ../.local/node_modules/.bin/stylelint $HOME/bin
+```
