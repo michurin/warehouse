@@ -27,7 +27,7 @@ GOOS=linux GOARCH=386 go build -o v2ray.i386 ./main
 # Commands to configure
 
 ```
-xray x25519
+v2ray x25519
 
 vless://${{UUID}}@${{IP}}:443?type=tcp&security=reality&pbk=${{PUBKEY}}&fp=chrome&sni=google.com&sid=aaaaaaaa&flow=xtls-rprx-vision#aaaaaaaa
 
