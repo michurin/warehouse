@@ -159,6 +159,7 @@ for_window [class="Display"] floating enable, move position center
 for_window [class="MPlayer"] floating enable, move position center
 for_window [class="Vncviewer"] floating enable, move position center
 for_window [class="gzdoom"] floating enable, move position center
+for_window [class="zoom"] floating enable, move position center
 
 # IDEAS
 #
