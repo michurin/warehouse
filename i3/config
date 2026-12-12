@@ -27,6 +27,7 @@ mode "start" {
     bindsym b mode "default"; $exec_limit $cmd_chrome
     bindsym i mode "default"; $exec_limit $cmd_chrome --user-data-dir=$HOME/.config/chrome-id --proxy-server='socks://127.0.0.1:1080'
     bindsym c mode "default"; $exec_limit $cmd_chrome --user-data-dir=$HOME/.config/chrome-cy
+    bindsym e mode "default"; $exec_limit env LANGUAGE=el_GR.UTF-8 LANG=el_GR.UTF-8 LC_ALL=el_GR.UTF-8 $cmd_chrome --user-data-dir=$HOME/.config/chrome-cy
     bindsym g mode "default"; exec --no-startup-id gimp
     bindsym d mode "default"; exec --no-startup-id gzdoom
     bindsym t mode "default"; exec --no-startup-id Telegram
