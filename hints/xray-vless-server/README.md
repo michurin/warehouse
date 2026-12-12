@@ -65,3 +65,33 @@ do
   perl -pe 's/(\d)(\d{9}[^\d])/\1_\2/;s/(\d)(\d{6}[^\d])/\1_\2/;s/link//;s/down/dn/;s{ }{"."x(21-length($_))}e;s/ /./g'
 done
 ```
+
+```
+grpcurl -plaintext -d '{"pattern": "", "reset": false}' 127.0.0.1:442 xray.app.stats.command.StatsService/QueryStats |
+  jq -r '.stat | sort_by(.name)[] | [.name, .value] | @tsv' |
+  column -t -s $'\t'
+```
+
+Methods overview:
+
+```
+grpcurl -plaintext 127.0.0.1:442 describe .xray.app.stats.command.StatsService
+grpcurl -plaintext 127.0.0.1:442 describe .xray.app.stats.command.StatsService.GetUsersStats
+grpcurl -plaintext 127.0.0.1:442 describe .xray.app.stats.command.GetUsersStatsRequest
+```
+
+# Update
+
+Build new version, check configs:
+
+```
+./v2ray run -test -config /opt/etc/xray/v2ray.jsonc
+```
+
+# Choosing correct domain for VLESS+REALITY
+
+```
+v2ray tls ping apple.com
+```
+
+You need `TLS 1.3`.
