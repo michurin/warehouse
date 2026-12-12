@@ -1,4 +1,4 @@
-local opt = vim.opt
+local opt = vim.o
 opt.guicursor = 'n-c-sm:block,i-ci-ve:ver25,r-cr-o-v:hor20'
 -- opt.colorcolumn = '80'
 opt.signcolumn = 'number' -- Always show sign column
@@ -94,7 +94,7 @@ function _G.pretty_qf_textfunc(info)
   return lines
 end
 
-vim.o.quickfixtextfunc = 'v:lua.pretty_qf_textfunc'
+opt.quickfixtextfunc = 'v:lua.pretty_qf_textfunc'
 
 --
 
