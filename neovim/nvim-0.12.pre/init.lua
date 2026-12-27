@@ -7,6 +7,7 @@ local QS = require('qfsort')
 local QH = require('qfhl')
 local CustomSelect = require('select')
 local CustomSpelling = require('spell')
+require('browser').setup(':0')
 
 --
 
